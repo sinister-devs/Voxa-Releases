@@ -2,7 +2,13 @@
 
 Official Dev and Prod installer repository. Application and backend source code are maintained separately in private repositories.
 
-## Download
+## Voxa · Mac account beta
+
+[Download Voxa 27.150 for macOS 14+](https://github.com/sinister-devs/Voxa-Releases/releases/download/v27.150-macos-prod-beta.1/Voxa-27.150-prod-universal.dmg) · [Checksums and release notes](https://github.com/sinister-devs/Voxa-Releases/releases/tag/v27.150-macos-prod-beta.1) · [Установка и промпт для коллег](INSTALL-PROD.ru.md)
+
+Public Prod test build. Sign in through the browser. No personal API key required. Stripe test mode only. Apple Development signature without notarization. If an older Dev is named Voxa.app, quit and rename that Dev to Voxa Dev.app before installing Voxa. Keep separate profiles.
+
+## Voxa Dev · Mac
 
 **[Download Voxa Dev 27.148 for Mac](https://github.com/sinister-devs/Voxa-Releases/releases/download/v27.148-macos-dev-beta.1/Voxa-27.148-universal.dmg)**
 
@@ -11,16 +17,16 @@ Official Dev and Prod installer repository. Application and backend source code 
 - [Release notes and SHA256 checksums](https://github.com/sinister-devs/Voxa-Releases/releases/tag/v27.148-macos-dev-beta.1).
 - [Инструкция на русском](INSTALL.ru.md).
 
-This is a **Dev beta** using your own OpenAI API key and separate provider billing. The server-connected Prod Free/Premium product is not published here yet. Windows 0.2.1 is available below as an unchanged archived beta; it does not include the newer Mac Dev features. Android is not available.
+This is a **Dev beta** using your own OpenAI API key and separate provider billing. Windows 0.2.1 is available below as an unchanged archived beta; it does not include the newer Mac Dev features. Android is not available.
 
-## Install or update
+## Install or update Dev
 
 [Russian prompt for Codex](INSTALL-PROMPT.ru.md) · [Russian manual guide](INSTALL.ru.md)
 
 Save drafts and finish recording. Quit Voxa, back up your application, Application Support/Voxa folder and preferences before replacing the existing Dev copy in place. Keep the Keychain entry. Recording retention may remove older audio on launch.
 
 1. Download the DMG and check its SHA256 against SHA256SUMS.txt in the release.
-2. Open the DMG and drag Voxa.app into Applications. Quit the old app before replacing it.
+2. Open the DMG and copy the Dev application into Applications as Voxa Dev.app. Never overwrite Voxa Prod. Quit the old app before replacing it.
 3. Launch Voxa Dev from Applications and configure your API key, microphone, Accessibility access and shortcuts.
 4. To use Magic, choose Magic Shortcut in Settings → Shortcuts. Say a command and keep speaking, or dictate an ordinary message. With selected text, ask to translate, rewrite or reply. Optional Live Dictation depends on editor support. Final dictation text also goes to the clipboard.
 
